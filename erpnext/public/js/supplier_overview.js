@@ -226,7 +226,7 @@ erpnext.SupplierOverview = class SupplierOverview extends erpnext.PartyOverview 
 					caption: (d) =>
 						[
 							COUNT.orders(d.count),
-							d.next_due && __("next due {0}", [moment(d.next_due).format("D MMM")]),
+							d.next_due && __("next due {0}", [frappe.datetime.str_to_user(d.next_due)]),
 						]
 							.filter(Boolean)
 							.join(" · "),

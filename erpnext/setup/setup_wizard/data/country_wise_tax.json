@@ -4712,10 +4712,139 @@
 		}
 	},
 
-	"South Korea": {
-		"South Korea Tax": {
-			"account_name": "VAT",
-			"tax_rate": 10.00
+	"Korea, Republic of": {
+		"chart_of_accounts": {
+			"*": {
+				"sales_tax_templates": [
+					{
+						"title": "\uacfc\uc138 \ub9e4\ucd9c (10%)",
+						"is_default": 1,
+						"taxes": [
+							{
+								"account_head": {
+									"account_name": "\ubd80\uac00\uc138\uc608\uc218\uae08",
+									"account_number": "255",
+									"root_type": "Liability",
+									"tax_rate": 10.0
+								},
+								"description": "\ubd80\uac00\uac00\uce58\uc138 10%",
+								"rate": 10.0
+							}
+						]
+					},
+					{
+						"title": "\uacfc\uc138 \ub9e4\ucd9c (10%, \ubd80\uac00\uc138 \ud3ec\ud568 \ub2e8\uac00)",
+						"taxes": [
+							{
+								"account_head": {
+									"account_name": "\ubd80\uac00\uc138\uc608\uc218\uae08",
+									"account_number": "255",
+									"root_type": "Liability",
+									"tax_rate": 10.0
+								},
+								"description": "\ubd80\uac00\uac00\uce58\uc138 10%",
+								"rate": 10.0,
+								"included_in_print_rate": 1
+							}
+						]
+					},
+					{
+						"title": "\uc601\uc138\uc728 \ub9e4\ucd9c (0%)",
+						"taxes": [
+							{
+								"account_head": {
+									"account_name": "\ubd80\uac00\uc138\uc608\uc218\uae08",
+									"account_number": "255",
+									"root_type": "Liability",
+									"tax_rate": 10.0
+								},
+								"description": "\ubd80\uac00\uac00\uce58\uc138 \uc601\uc138\uc728",
+								"rate": 0.0
+							}
+						]
+					},
+					{
+						"title": "\uba74\uc138 \ub9e4\ucd9c",
+						"taxes": []
+					}
+				],
+				"purchase_tax_templates": [
+					{
+						"title": "\uacfc\uc138 \ub9e4\uc785 (10%)",
+						"is_default": 1,
+						"taxes": [
+							{
+								"account_head": {
+									"account_name": "\ubd80\uac00\uc138\ub300\uae09\uae08",
+									"account_number": "135",
+									"root_type": "Asset",
+									"tax_rate": 10.0
+								},
+								"description": "\ubd80\uac00\uac00\uce58\uc138 10%",
+								"rate": 10.0
+							}
+						]
+					},
+					{
+						"title": "\uacfc\uc138 \ub9e4\uc785 (10%, \ubd80\uac00\uc138 \ud3ec\ud568 \ub2e8\uac00)",
+						"taxes": [
+							{
+								"account_head": {
+									"account_name": "\ubd80\uac00\uc138\ub300\uae09\uae08",
+									"account_number": "135",
+									"root_type": "Asset",
+									"tax_rate": 10.0
+								},
+								"description": "\ubd80\uac00\uac00\uce58\uc138 10%",
+								"rate": 10.0,
+								"included_in_print_rate": 1
+							}
+						]
+					},
+					{
+						"title": "\uc601\uc138\uc728 \ub9e4\uc785 (0%)",
+						"taxes": [
+							{
+								"account_head": {
+									"account_name": "\ubd80\uac00\uc138\ub300\uae09\uae08",
+									"account_number": "135",
+									"root_type": "Asset",
+									"tax_rate": 10.0
+								},
+								"description": "\ubd80\uac00\uac00\uce58\uc138 \uc601\uc138\uc728",
+								"rate": 0.0
+							}
+						]
+					},
+					{
+						"title": "\uba74\uc138 \ub9e4\uc785",
+						"taxes": []
+					}
+				],
+				"item_tax_templates": [
+					{
+						"title": "\uba74\uc138 \ud488\ubaa9",
+						"taxes": [
+							{
+								"tax_type": {
+									"account_name": "\ubd80\uac00\uc138\uc608\uc218\uae08",
+									"account_number": "255",
+									"root_type": "Liability",
+									"tax_rate": 0.0
+								}
+							},
+							{
+								"tax_type": {
+									"account_name": "\ubd80\uac00\uc138\ub300\uae09\uae08",
+									"account_number": "135",
+									"root_type": "Asset",
+									"tax_rate": 0.0
+								}
+							}
+						]
+					}
+				]
+			}
 		}
 	},
 

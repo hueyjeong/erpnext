@@ -4819,6 +4819,23 @@
 					{
 						"title": "\uba74\uc138 \ub9e4\uc785",
 						"taxes": []
+					},
+					{
+						"title": "\ubd88\uacf5\uc81c \ub9e4\uc785 (10%)",
+						"taxes": [
+							{
+								"account_head": {
+									"account_name": "\ubd80\uac00\uc138\ub300\uae09\uae08",
+									"account_number": "135",
+									"root_type": "Asset",
+									"tax_rate": 10.0
+								},
+								"description": "\ubd80\uac00\uac00\uce58\uc138 10% (\ubd88\uacf5\uc81c)",
+								"rate": 10.0,
+								"category": "Valuation and Total",
+									"kr_nondeductible": 1
+							}
+						]
 					}
 				],
 				"item_tax_templates": [

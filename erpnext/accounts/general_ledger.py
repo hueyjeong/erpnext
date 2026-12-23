@@ -516,6 +516,9 @@ def process_debit_credit_difference(gl_map):
 	voucher_type = gl_map[0].voucher_type
 	voucher_no = gl_map[0].voucher_no
 	allowance = get_debit_credit_allowance(voucher_type, precision)
+	if not precision and flt(gl_map[0].get("transaction_exchange_rate") or 1) != 1:
+		# converting each row to a currency without decimals (KRW, JPY) can leave a few units
+		allowance = 5.0
 
 	debit_credit_diff, trx_cur_debit_credit_diff = get_debit_credit_difference(gl_map, precision)
 

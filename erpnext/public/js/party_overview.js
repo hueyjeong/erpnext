@@ -265,10 +265,7 @@ erpnext.PartyOverview = class PartyOverview {
 	period_text() {
 		const range = this.overview?.data?.period_range;
 		if (!range) return "";
-		const from = moment(range.from_date);
-		const to = moment(range.to_date);
-		const from_fmt = from.year() === to.year() ? "D MMM" : "D MMM YYYY";
-		return from.format(from_fmt) + " – " + to.format("D MMM YYYY");
+		return [range.from_date, range.to_date].map((d) => frappe.datetime.str_to_user(d)).join(" – ");
 	}
 
 	render_position() {

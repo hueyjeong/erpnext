@@ -119,7 +119,7 @@ erpnext.CustomerOverview = class CustomerOverview extends erpnext.PartyOverview 
 		const t = this.overview?.data?.trend;
 		const notes = [];
 		if (t?.average) notes.push(__("Avg {0}", [this.money0(t.average)]));
-		if (t?.has_mtd) notes.push(__("{0} is month to date", [moment(t.points.at(-1).month).format("MMM")]));
+		if (t?.has_mtd) notes.push(__("{0} is month to date", [__(moment(t.points.at(-1).month).format("MMM"))]));
 		return {
 			title: __("Monthly Sales Trend"),
 			subtitle: __("Monthly, net of returns"),
